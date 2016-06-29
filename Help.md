@@ -4,7 +4,7 @@ Follow these instructions to create test data for SharePoint with **Acceleratio.
 ![Step 1](https://cloud.githubusercontent.com/assets/19644161/16447564/7b847ce8-3ded-11e6-881a-20d130f24536.png)
 
 2. Select a domain to **create your user and group accounts**. Choose an organizational unit, define the number of users in your environment and the number of security groups, and set a limit for thr number of users that can be created in the security groups. Click Next to continue. 
-![Step 2](https://cloud.githubusercontent.com/assets/19644161/16447566/7f36d99e-3ded-11e6-9713-403f1efe7a8d)
+![Step 2](https://cloud.githubusercontent.com/assets/19644161/16447566/7f36d99e-3ded-11e6-9713-403f1efe7a8d.png)
 
 3. **Generate new Web Applications** and provide the owner’s username, password, and email and the SQL server name. You can also use existing SharePoint Web Applications. Click Next to continue. 
 ![Step 3](https://cloud.githubusercontent.com/assets/19644161/16447574/826d175e-3ded-11e6-8520-b2d19dcfe085.png)
